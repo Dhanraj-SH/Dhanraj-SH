@@ -67,18 +67,19 @@ Always learning. Always building.
   <a href="mailto:dhanrajsh445@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### 📊 GitHub Stats
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=https%3A%2F%2Fgithub.com%2FDhanraj-SH&show_icons=true&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=https%3A%2F%2Fgithub.com%2FDhanraj-SH&layout=compact&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Dhanraj-SH&show_icons=true&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Dhanraj-SH&layout=compact&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=https%3A%2F%2Fgithub.com%2FDhanraj-SH&bg_color=00000000&color=ec7332&line=ec7332&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dhanraj-SH&bg_color=00000000&color=ec7332&line=ec7332&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
 </p>
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/https%3A%2F%2Fgithub.com%2FDhanraj-SH">https://github.com/Dhanraj-SH</a></i></p>
+
+<p align="center">
+  <i>⭐️ From <a href="https://github.com/Dhanraj-SH">Dhanraj-SH</a></i>
+</p>
