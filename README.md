@@ -8,6 +8,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=360&height=44&lines=Code.%20Create.%20Repeat." alt="Typing headlines" />
 </p>
 
+<p align="center">
+  <img alt="contribution snake" width="85%" src="https://raw.githubusercontent.com/1amSimp1e/1amSimp1e/544749532955a2438af7a7934a17731aa0ea1b43/github-contribution-grid-snake.svg" />
+</p>
+
 ### 🚀 About Me
 
 Hey, I'm Dhanraj 👋  
