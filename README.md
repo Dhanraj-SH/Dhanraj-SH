@@ -113,27 +113,53 @@ I contribute to open source to learn from experienced maintainers and to give ba
 
 ---
 
-## 🧊 Contribution Graph
+## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://metrics.lecoq.io/Dhanraj-SH?template=classic&base=0&isocalendar=1&isocalendar.duration=full-year&config.timezone=Asia/Kolkata" width="100%" alt="3D contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhanraj-SH&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=ec7332&line=2f81f7&point=ffffff&area=true&area_color=2f81f7" width="100%" alt="Contribution graph" />
 </p>
 
 ---
 
-## 📊 GitHub Metrics
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://metrics.lecoq.io/Dhanraj-SH?template=classic&base=header,activity,community,repositories,metadata&languages=1&languages.limit=8&config.timezone=Asia/Kolkata" width="100%" alt="GitHub overview" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Dhanraj-SH&show_icons=true&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&count_private=true" height="165" alt="stats" />
-  <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Dhanraj-SH&layout=compact&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&langs_count=8" height="165" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Dhanraj-SH&show_icons=true&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Dhanraj-SH&layout=compact&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Dhanraj-SH&theme=tokyonight&hide_border=true&background=00000000&ring=ec7332&fire=ec7332&currStreakLabel=ec7332" alt="GitHub streak" />
+</p>
+
+---
+
+## 🌸 Anime & Manga
+
+<p align="center">
+  <a href="https://anilist.co/user/XSaku/">
+    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=vertical&cardType=animeStats" width="24%" alt="Anime stats" />
+    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=default&cardType=animeGenres" width="49%" alt="Anime genres" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://anilist.co/user/XSaku/">
+    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=default&cardType=activityHeatmap" width="100%" alt="Activity heatmap" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://anilist.co/user/XSaku/">
+    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=default&cardType=currentlyWatchingReading" width="100%" alt="Currently watching and reading" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://anilist.co/user/XSaku/">
+    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=default&cardType=genreDiversity" width="49%" alt="Genre diversity" />
+    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=default&cardType=animeGenreSynergy" width="49%" alt="Genre synergy" />
+  </a>
 </p>
 
 ---
