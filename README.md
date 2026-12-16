@@ -113,6 +113,14 @@ I contribute to open source to learn from experienced maintainers and to give ba
 
 ---
 
+## 🧊 Contribution Graph
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+</p>
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
