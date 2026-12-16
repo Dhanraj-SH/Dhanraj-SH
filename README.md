@@ -116,7 +116,7 @@ I contribute to open source to learn from experienced maintainers and to give ba
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhanraj-SH&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=ec7332&line=2f81f7&point=ffffff&area=true&area_color=2f81f7" width="100%" alt="Contribution graph" />
+  <img src="https://ghchart.rshah.org/216e39/Dhanraj-SH" width="100%" alt="Dhanraj-SH's GitHub contribution graph" />
 </p>
 
 ---
@@ -134,42 +134,11 @@ I contribute to open source to learn from experienced maintainers and to give ba
 
 ---
 
-## 🌸 Anime & Manga
-
-<p align="center">
-  <a href="https://anilist.co/user/XSaku/">
-    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=vertical&cardType=animeStats" width="24%" alt="Anime stats" />
-    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=default&cardType=animeGenres" width="49%" alt="Anime genres" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://anilist.co/user/XSaku/">
-    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=default&cardType=activityHeatmap" width="100%" alt="Activity heatmap" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://anilist.co/user/XSaku/">
-    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=default&cardType=currentlyWatchingReading" width="100%" alt="Currently watching and reading" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://anilist.co/user/XSaku/">
-    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=default&cardType=genreDiversity" width="49%" alt="Genre diversity" />
-    <img src="https://api.anicards.alpha49.com/card.svg?userId=8162600&colorPreset=default&variation=default&cardType=animeGenreSynergy" width="49%" alt="Genre synergy" />
-  </a>
-</p>
-
----
-
 ## 🔗 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dhanrajsh/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://instagram.com/_mr__saku" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://anilist.co/user/XSaku/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/AniList-XSaku-02A9FF?style=for-the-badge&logo=anilist&logoColor=white" alt="AniList" /></a>
   <a href="mailto:dhanrajsh445@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
