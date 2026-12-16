@@ -20,7 +20,8 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: metrics.isometric.svg
           base: ""
-          plugin_isometric: yes
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
 
       # 2) Overview: header, activity, community, repositories + languages
       - uses: lowlighter/metrics@latest
