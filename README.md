@@ -116,7 +116,7 @@ I contribute to open source to learn from experienced maintainers and to give ba
 ## 🧊 Contribution Graph
 
 <p align="center">
-  <img src="./metrics.isometric.svg" width="100%" alt="3D contribution graph" />
+  <img src="https://metrics.lecoq.io/Dhanraj-SH?template=classic&base=0&isocalendar=1&isocalendar.duration=full-year&config.timezone=Asia/Kolkata" width="100%" alt="3D contribution graph" />
 </p>
 
 ---
@@ -124,19 +124,12 @@ I contribute to open source to learn from experienced maintainers and to give ba
 ## 📊 GitHub Metrics
 
 <p align="center">
-  <img src="./metrics.overview.svg" width="100%" alt="GitHub overview" />
+  <img src="https://metrics.lecoq.io/Dhanraj-SH?template=classic&base=header,activity,community,repositories,metadata&languages=1&languages.limit=8&config.timezone=Asia/Kolkata" width="100%" alt="GitHub overview" />
 </p>
 
-### 🌍 Open Source Contributions
-
 <p align="center">
-  <img src="./metrics.notable.svg" width="100%" alt="Notable contributions" />
-</p>
-
-### 🏆 Achievements
-
-<p align="center">
-  <img src="./metrics.achievements.svg" width="100%" alt="Achievements" />
+  <img src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Dhanraj-SH&show_icons=true&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&count_private=true" height="165" alt="stats" />
+  <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Dhanraj-SH&layout=compact&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&langs_count=8" height="165" alt="top langs" />
 </p>
 
 <p align="center">
@@ -150,6 +143,7 @@ I contribute to open source to learn from experienced maintainers and to give ba
 <p align="center">
   <a href="https://www.linkedin.com/in/dhanrajsh/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://instagram.com/_mr__saku" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://anilist.co/user/XSaku/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/AniList-XSaku-02A9FF?style=for-the-badge&logo=anilist&logoColor=white" alt="AniList" /></a>
   <a href="mailto:dhanrajsh445@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
