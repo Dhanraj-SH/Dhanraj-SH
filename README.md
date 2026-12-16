@@ -116,24 +116,31 @@ I contribute to open source to learn from experienced maintainers and to give ba
 ## 🧊 Contribution Graph
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+  <img src="./metrics.isometric.svg" width="100%" alt="3D contribution graph" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Metrics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Dhanraj-SH&show_icons=true&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Dhanraj-SH&layout=compact&theme=tokyonight&title_color=ec7332&icon_color=ec7332&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img src="./metrics.overview.svg" width="100%" alt="GitHub overview" />
+</p>
+
+### 🌍 Open Source Contributions
+
+<p align="center">
+  <img src="./metrics.notable.svg" width="100%" alt="Notable contributions" />
+</p>
+
+### 🏆 Achievements
+
+<p align="center">
+  <img src="./metrics.achievements.svg" width="100%" alt="Achievements" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Dhanraj-SH&theme=tokyonight&hide_border=true&background=00000000&ring=ec7332&fire=ec7332&currStreakLabel=ec7332" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img alt="contribution snake" width="85%" src="https://raw.githubusercontent.com/Dhanraj-SH/Dhanraj-SH/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
