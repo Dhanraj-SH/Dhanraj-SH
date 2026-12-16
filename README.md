@@ -10,25 +10,26 @@
 
 <p align="center">
   <a href="https://github.com/Dhanraj-SH?tab=followers"><img src="https://img.shields.io/github/followers/Dhanraj-SH?style=for-the-badge&logo=github&color=ec7332&labelColor=0d1117" alt="Followers" /></a>
-  <a href="https://github.com/Dhanraj-SH?tab=repositories"><img src="https://img.shields.io/github/stars/Dhanraj-SH?style=for-the-badge&logo=starship&color=2f81f7&labelColor=0d1117&affiliations=OWNER" alt="Stars" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Dhanraj-SH&style=for-the-badge&color=ec7332&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Dhanraj-SH&style=for-the-badge&color=2f81f7&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
 
 ## 👋 About Me
 
-- 🔭 Building full-stack web apps and exploring machine learning
-- 🌱 Currently learning: **<!-- e.g. system design, Rust, LLM tooling -->**
-- 🤝 Actively contributing to **open source**. Open to collaborating on good-first-issues and beyond
-- 💬 Ask me about: JavaScript, TypeScript, React, Node.js, Python
-- ⚡ Fun fact: **<!-- add something about yourself -->**
+I'm a full-stack developer who enjoys turning ideas into working products, from polished React interfaces to Node.js APIs and Python-based machine learning experiments.
+
+- 🔭 Building web and mobile apps with **React, React Native, Node.js and TypeScript**
+- 🧠 Exploring **machine learning** with PyTorch, TensorFlow, pandas and NumPy
+- 🌱 Learning by shipping: every project teaches me something new
+- 🤝 Getting into **open source**: reading real codebases, fixing bugs and improving docs
+- 📫 Best way to reach me: [LinkedIn](https://www.linkedin.com/in/dhanrajsh/) or [email](mailto:dhanrajsh445@gmail.com)
 
 ---
 
 ## 🌍 Open Source
 
-I'm getting into open source and learning from real-world codebases, one pull request at a time.
+I contribute to open source to learn from experienced maintainers and to give back to the tools I use every day. Here's my live activity on GitHub:
 
 <p align="left">
   <a href="https://github.com/pulls?q=is%3Apr+author%3ADhanraj-SH+is%3Amerged+-user%3ADhanraj-SH"><img src="https://img.shields.io/badge/Merged%20PRs-view%20all-2ea44f?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" /></a>
@@ -36,27 +37,21 @@ I'm getting into open source and learning from real-world codebases, one pull re
   <a href="https://github.com/issues?q=is%3Aissue+author%3ADhanraj-SH+-user%3ADhanraj-SH"><img src="https://img.shields.io/badge/Issues%20Reported-view%20all-2f81f7?style=for-the-badge&logo=github&logoColor=white" alt="Issues" /></a>
 </p>
 
-### 🔧 Contributions
+### 🎯 What I contribute to
 
-| Project | What I did | Status |
-| :-- | :-- | :-: |
-| [owner/repo](https://github.com/owner/repo) | Short description of your change | 🟣 Merged |
-| [owner/repo](https://github.com/owner/repo) | Short description of your change | 🟢 Open |
+- 🐛 **Bug fixes** in JavaScript, TypeScript and Python projects
+- 📝 **Documentation** improvements, typo fixes and clearer examples
+- ✅ **Tests** and small quality-of-life improvements
+- 🔎 **Good first issues**: [browse TypeScript](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+language%3ATypeScript) · [JavaScript](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+language%3AJavaScript) · [Python](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+language%3APython)
 
-> Replace the sample rows above as your contributions land.
+### 📌 How I work on a contribution
 
-### 🎯 What I'm looking for
-
-- Beginner-friendly issues labelled [`good first issue`](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+language%3ATypeScript) in **TypeScript / JavaScript / Python** projects
-- Documentation fixes, bug reports and test coverage improvements
-- Projects with welcoming maintainers and clear contribution guides
-
-### 📌 My contribution workflow
-
-1. Read `CONTRIBUTING.md` and look for an existing issue
+1. Read `CONTRIBUTING.md` and find (or open) an issue first
 2. Comment to claim it, then fork and branch (`fix/short-description`)
-3. Keep PRs small, tested and focused
-4. Respond to review feedback quickly
+3. Keep pull requests small, tested and focused
+4. Respond to review feedback quickly and kindly
+
+> 💡 Maintainer? If you have a beginner-friendly issue, feel free to point me to it.
 
 ---
 
@@ -115,29 +110,6 @@ I'm getting into open source and learning from real-world codebases, one pull re
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </p>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Dhanraj-SH/REPO-1">Project One</a></h3>
-      <p>One-line description of what it does and why it matters.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Dhanraj-SH/REPO-2">Project Two</a></h3>
-      <p>One-line description of what it does and why it matters.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-    </td>
-  </tr>
-</table>
-
-> Or pin your best repos on your profile and delete this section.
 
 ---
 
